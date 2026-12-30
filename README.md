@@ -150,5 +150,5 @@ Build a web interface for real-time classification
 
 👤 Author
 
-Aditya Kumar Rawani
-B.Tech, Indian Institute of Technology Guwahati
+Soumi Nath
+M.Tech, Indian Institute of Technology Guwahati
